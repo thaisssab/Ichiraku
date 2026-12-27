@@ -2,7 +2,7 @@
 
 Um site inspirado no restaurante de lámen do Naruto. A ideia foi imaginar como seria o site do Ichiraku se ele existisse de verdade.
 
-![Naruto comendo lámen no Ichiraku](public/ichiraku/hero.webp)
+![Naruto comendo lámen no Ichiraku](public/ichiraku/readme-captura.png)
 
 ## O que tem no site
 
