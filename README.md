@@ -1,17 +1,35 @@
 # Ichiraku Ramen
 
-Site em React, TypeScript, Vite e Tailwind CSS.
+Um site inspirado no restaurante de lámen do Naruto. A ideia foi imaginar como seria o site do Ichiraku se ele existisse de verdade.
 
-## Rodar localmente
+![Naruto comendo lámen no Ichiraku](public/ichiraku/hero.webp)
 
-Instale o Node.js LTS. Na pasta do projeto, rode:
+## O que tem no site
 
-```sh
-npm install
-npm run dev
-```
+- Cardápio ilustrado com seis opções de lámen.
+- Carrinho com ajuste de quantidades e cálculo do total.
+- Galeria do restaurante, história de Teuchi e Ayame e avaliações dos personagens.
+- Layout adaptado para celular e desktop.
 
-Abra o endereço mostrado no terminal. Para verificar os tipos, use `npm run check`. Para gerar a versão de produção, use `npm run build`.
+## Como executar
 
-Pedidos e mensagens não são enviados pelo site.
-"# Ichiraku" 
+1. Instale o [Node.js LTS](https://nodejs.org/), na versão 22.12 ou superior.
+2. Baixe o projeto pelo botão **Code → Download ZIP** do GitHub e extraia o arquivo.
+3. Abra o terminal na pasta que contém o `package.json` e rode:
+
+   ```bash
+   npm install
+   npm run dev
+   ```
+
+4. Abra no navegador o endereço que aparecer no terminal.
+
+Não precisa instalar o `pnpm`. Se o terminal não reconhecer `npm` logo após instalar o Node.js, feche e abra o terminal novamente.
+
+## Tecnologias
+
+React, TypeScript, Vite e Tailwind CSS.
+
+## Sobre
+
+Projeto de fãs, não oficial. O carrinho permite montar um pedido no navegador, mas não envia pedidos. O formulário de contato valida os campos sem enviar mensagens.
